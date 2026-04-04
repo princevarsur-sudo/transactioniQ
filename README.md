@@ -70,12 +70,14 @@ TransactIQ-AML-KYC-Analytics/
 ## 📊 Dashboard Pages - TransactIQ Overview  
 
 **Page 1 - AML Executive Command Center**  
+
+![AML_Executive_Command_Center](Dashboard/screenshots/AML_Executive_Command_Center.jpg)
   
 A centralized view for compliance leadership, delivering real-time visibility into AML exposure. It consolidates customer onboarding, KYC health, alerts, EDD cases, and regulatory reporting into a single decision-making layer.  
 
 **Page 2 - Client Onboarding & KYC Compliance** 
 
-Focuses on the first line of defense — customer identification. It highlights KYC completeness, ID validation gaps, and flags incomplete profiles that pose regulatory risk if left unresolved.  
+Focuses on the first line of defense - customer identification. It highlights KYC completeness, ID validation gaps, and flags incomplete profiles that pose regulatory risk if left unresolved.  
 
 **Page 3 - Customer Risk & EDD Management**  
 
