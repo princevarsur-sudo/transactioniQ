@@ -70,21 +70,27 @@ TransactIQ-AML-KYC-Analytics/
 ## 📊 Dashboard Pages - TransactIQ Overview  
 
 **Page 1 - AML Executive Command Center**  
+  
 A centralized view for compliance leadership, delivering real-time visibility into AML exposure. It consolidates customer onboarding, KYC health, alerts, EDD cases, and regulatory reporting into a single decision-making layer.  
 
-**Page 2 - KYC & Client Onboarding**  
+**Page 2 - Client Onboarding & KYC Compliance** 
+
 Focuses on the first line of defense — customer identification. It highlights KYC completeness, ID validation gaps, and flags incomplete profiles that pose regulatory risk if left unresolved.  
 
 **Page 3 - Customer Risk & EDD Management**  
+
 Segments customers into risk tiers and tracks Enhanced Due Diligence (EDD) cases. Provides visibility into high-risk customers, investigation progress, and escalation status to ensure effective risk handling.  
 
 **Page 4 - Transaction Monitoring, Sanctions & Alerts**  
+
 Captures suspicious activity across transactions, generating alerts based on AML typologies and sanctions screening. Acts as the intelligence layer driving investigations.  
 
-**Page 5 - Case Management & SLA Control**  
+**Page 5 - AML Case Management & SLA Control** 
+
 Monitors the lifecycle of EDD cases, analyst workload, and SLA adherence. Identifies delays and ensures timely investigation to meet compliance standards.  
 
-**Page 6 - SAR / STR Reporting**  
+**Page 6 - SAR / STR Filing & Regulatory Reporting**  
+
 Tracks regulatory filings for confirmed suspicious activity, ensuring reporting accuracy, timeliness, and audit readiness.
 
 ---
