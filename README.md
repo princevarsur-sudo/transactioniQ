@@ -71,27 +71,37 @@ TransactIQ-AML-KYC-Analytics/
 
 **Page 1 - AML Executive Command Center**  
 
-![AML_Executive_Command_Center](Dashboard/screenshots/AML_Executive_Command_Center.jpg)
+![AML Executive Command Center](Dashboard/Screenshots/AML_Executive_Command_Center.jpg)
   
 A centralized view for compliance leadership, delivering real-time visibility into AML exposure. It consolidates customer onboarding, KYC health, alerts, EDD cases, and regulatory reporting into a single decision-making layer.  
 
 **Page 2 - Client Onboarding & KYC Compliance** 
 
+![Client Onboarding & KYC Compliance](Dashboard/Screenshots/Client_Onboarding_KYC_Compliance.jpg)
+
 Focuses on the first line of defense - customer identification. It highlights KYC completeness, ID validation gaps, and flags incomplete profiles that pose regulatory risk if left unresolved.  
 
 **Page 3 - Customer Risk & EDD Management**  
+
+![Customer Risk & EDD Management](Dashboard/Screenshots/Customer_Risk_EDD_Management.jpg)
 
 Segments customers into risk tiers and tracks Enhanced Due Diligence (EDD) cases. Provides visibility into high-risk customers, investigation progress, and escalation status to ensure effective risk handling.  
 
 **Page 4 - Transaction Monitoring, Sanctions & Alerts**  
 
+![Transaction Monitoring, Sanctions & Alert](Dashboard/Screenshots/Transaction_Monitoring_Sanctions_Alerts.jpg)
+
 Captures suspicious activity across transactions, generating alerts based on AML typologies and sanctions screening. Acts as the intelligence layer driving investigations.  
 
-**Page 5 - AML Case Management & SLA Control** 
+**Page 5 - AML Case Management & SLA Control**
+
+![AML Case Management & SLA Control](Dashboard/Screenshots/AML_Case_Management_SLA_Control.jpg)
 
 Monitors the lifecycle of EDD cases, analyst workload, and SLA adherence. Identifies delays and ensures timely investigation to meet compliance standards.  
 
 **Page 6 - SAR / STR Filing & Regulatory Reporting**  
+
+![SAR_STR Filing & Regulatory Reporting](Dashboard/Screenshots/SAR_STR_Filing_Regulatory_Reporting.jpg)
 
 Tracks regulatory filings for confirmed suspicious activity, ensuring reporting accuracy, timeliness, and audit readiness.
 
