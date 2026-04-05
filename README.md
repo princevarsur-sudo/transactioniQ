@@ -19,8 +19,9 @@ An end-to-end Anti-Money Laundering (AML) and Know Your Customer (KYC) analytics
 TransactIQ-AML-KYC-Analytics/
 │
 ├── 📊 Dashboard/
+│   └── Folder/
 │   ├── TransactIQ_AML_KYC_Analytics.pbix
-│   └── screenshots/
+│   └── Screenshots/
 │       ├── AML_Executive_Command_Center.png
 │       ├── Client_Onboarding_KYC_Compliance.png
 │       ├── Customer_Risk_EDD_Management.png
